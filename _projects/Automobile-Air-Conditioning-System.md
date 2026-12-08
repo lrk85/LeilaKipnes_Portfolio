@@ -8,12 +8,10 @@ image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
-
 For Thermodynamics, we were asked to calculate the effects of redesigning an air-conditioning system to use R-1234yf instead of R-134a. 
 
+![All Hand Calculations]({{ "/assets/images/Hand Calcs.jpg" | relative_url }}){: .inline-image-l}
+
+![Comparison of Values Table]({{ "/assets/images/Comp Table.jpg" | relative_url }}){: .inline-image-l}
+
 Replacing R-134a with R-1234yf requires changes to the system components because the two refrigerants have different thermodynamic properties, even when operating at the same evaporator and condenser temperatures. In our calculations, R-1234yf required a higher mass flow rate and compressor inlet volumetric flow rate to maintain the same cooling capacity. This means the compressor would need approximately 14.6% greater displacement if its speed and volumetric efficiency remain unchanged. The compressor also requires more power, while the system's COP decreases, indicating that R-1234yf is less efficient under the specified operating conditions. The expansion valve may also need to be resized or recalibrated because the refrigerant's mass-flow requirements and pressure conditions differ. Overall, converting the system is not simply a matter of replacing the refrigerant; the compressor and expansion valve must be adapted to account for the new refrigerant's properties and maintain the required cooling performance.
-
-![All Hand Calculations]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
-
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
