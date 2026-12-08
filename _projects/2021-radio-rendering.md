@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: MAE 2210 Homework #11
+description: Automobile Air-Conditioning System
 technologies:
   - Autodesk Fusion
 featured: false   # change to true to always show this project on your home page
@@ -12,9 +12,9 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
-For a class, we were asked to CAD a complex object. This design was...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. 
+For Thermodynamics, we were asked to calculate the effects of redesigning an air-conditioning system to use R-1234yf instead of R-134a. 
 
-Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+Replacing R-134a with R-1234yf requires changes to the system components because the two refrigerants have different thermodynamic properties, even when operating at the same evaporator and condenser temperatures. In our calculations, R-1234yf required a higher mass flow rate and compressor inlet volumetric flow rate to maintain the same cooling capacity. This means the compressor would need approximately 14.6% greater displacement if its speed and volumetric efficiency remain unchanged. The compressor also requires more power, while the system's COP decreases, indicating that R-1234yf is less efficient under the specified operating conditions. The expansion valve may also need to be resized or recalibrated because the refrigerant's mass-flow requirements and pressure conditions differ. Overall, converting the system is not simply a matter of replacing the refrigerant; the compressor and expansion valve must be adapted to account for the new refrigerant's properties and maintain the required cooling performance.
 
 ![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
