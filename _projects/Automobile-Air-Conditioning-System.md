@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE 2210 Homework #11
+title: MAE 2210 Homework 11
 description: Automobile Air-Conditioning System
 
 featured: false   # change to true to always show this project on your home page
