@@ -2,7 +2,7 @@
 layout: project
 title: MAE 2210 Homework 11
 description: Automobile Air-Conditioning System
-
+image: /assets/images/air condit.jpg
 featured: false   # change to true to always show this project on your home page
 ---
 
