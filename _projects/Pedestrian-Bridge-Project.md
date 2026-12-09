@@ -8,7 +8,7 @@ featured: false   # change to true to always show this project on your home page
 
 For Statics & Mechanics of Solids we were tasked with designing a truss for a pedestrian bridge. The Ithaca community needs a lightweight pedestrian bridge across a narrow gorge. The bridge spans 12 m and is 2.0 m wide. It carries a 30 kN uniformly distributed pedestrian load shared equally between two planar, pin-jointed trusses, with a minimum factor of safety of 2.0 and a vertical deflection limit of 25 mm. The objective is to design the bridge with the lowest total mass that satisfies all of these.
 
-
+| ![FinaL Truss Design]({{ "/assets/images/truss-design.jpg" | relative_url }})
 
 
 
