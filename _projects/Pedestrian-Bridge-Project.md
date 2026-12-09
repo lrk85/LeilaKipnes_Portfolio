@@ -2,6 +2,7 @@
 layout: project
 title: MAE 2020 Project
 description: Pedestrian Bridge
+image: /assets/images/truss-sample.jpg
 
 featured: false   # change to true to always show this project on your home page
 ---
